@@ -12,7 +12,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/content/new_insurance_data (1) (1) (1).csv')
+df = pd.read_csv('new_insurance_data.csv')
 
 df
 
